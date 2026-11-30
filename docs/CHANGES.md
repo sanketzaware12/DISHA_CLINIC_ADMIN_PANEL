@@ -1,3 +1,11 @@
+## Dashboard v5 – premium redesign
+- Replaced the "Pages / published" stat card (always 8/8) with a live **SEO ready** card (pages with title + description, and how many need review).
+- Stat cards: per-card accent colours and a live-percentage badge.
+- Donut chart: rounded gradient segments; hovering a segment or a legend row highlights both and shows the value in the centre.
+- Bar chart: animated gradient bars, hover tooltip (live / not live / % live), live-rate chip. Shows one centred bar per type when nothing is "not live".
+- Cards, empty states, quick actions, latest blogs, SEO overview, activity timeline and website status restyled. Responsive breakpoints retuned for tablet.
+- Files changed: `assets/css/dashboard.css`, `assets/js/dashboard.js` only.
+
 # Modified and new files
 
 ## New
